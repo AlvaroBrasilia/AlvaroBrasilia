@@ -24,4 +24,4 @@ Over 20 years building APIs, distributed systems and legacy rewrites: CAIRS Adop
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/alvarobrasilia/) · [me@alvaroandrade.dev](mailto:me@alvaroandrade.dev)
+[LinkedIn](https://www.linkedin.com/in/alvaroandradev/) · [me@alvaroandrade.dev](mailto:me@alvaroandrade.dev)
